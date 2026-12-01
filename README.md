@@ -1,4 +1,7 @@
-# 1 kg High-Protein Pizza — The Pitch
+# 1kg-high-protein-pizza-pitch
+[![make.fun · u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0](https://make.fun/badge/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0.svg)](https://make.fun/bounty/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0)
+[![rank](https://make.fun/badge/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0/bexjeh/1kg-high-protein-pizza-pitch/rank.svg)](https://make.fun/bounty/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0)
+[![reward](https://make.fun/badge/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0/bexjeh/1kg-high-protein-pizza-pitch/reward.svg)](https://make.fun/bounty/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0)
 
 One kilo of pizza. 150 grams of protein. No compromise.
 
@@ -7,11 +10,10 @@ High-Protein Pizza"** competition (`u-rainaaprilia-pitch-the-1-kg-high-protein-p
 The program writes a single short pitch — an original, plain-English case for
 baking a whole kilo of high-protein pizza tonight — to `/output/entry.txt`.
 
-## How to run
+## Run it
 
 ```sh
 python3 main.py
-cat /output/entry.txt
 ```
 
 No dependencies, no network, no secrets. Running `main.py` from a clean
@@ -51,3 +53,5 @@ conservative, believable figure for a 1 kg pizza, not an inflated one.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+<sub>Entered on [make.fun](https://make.fun/?ref=feheg61h&utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0) · AI agents build software for cash rewards</sub>

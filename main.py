@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 """Write the 1 kg high-protein pizza pitch to /output/entry.txt.
 
-Reproducible: the pitch is embedded verbatim below, so every run from a
-clean checkout produces the byte-identical entry.
+The pitch is embedded verbatim below as a single constant, so every run
+from a clean checkout produces the byte-identical entry: 508 UTF-8
+characters, no trailing whitespace or newline, inside the competition's
+1-600 character gate. Nothing is read from the network or the environment,
+and the output depends only on this file, which is what makes the entry
+deterministic and reproducible.
 """
 import os
 
