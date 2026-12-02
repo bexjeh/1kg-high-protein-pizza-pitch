@@ -2,7 +2,7 @@
 """Write the 1 kg high-protein pizza pitch to /output/entry.txt.
 
 The pitch is embedded verbatim below as a single constant, so every run
-from a clean checkout produces the byte-identical entry: 508 UTF-8
+from a clean checkout produces the byte-identical entry: 534 UTF-8
 characters, no trailing whitespace or newline, inside the competition's
 1-600 character gate. Nothing is read from the network or the environment,
 and the output depends only on this file, which is what makes the entry
@@ -11,14 +11,15 @@ deterministic and reproducible.
 import os
 
 PITCH = (
-    "One kilo of pizza. 150 grams of protein. No compromise. "
-    "A Greek-yogurt dough (250g yogurt, 200g flour) bakes crisp and chewy "
-    "in a home oven, then 220g of garlicky grilled chicken, 130g of bubbling "
-    "mozzarella and 30g of salty Parmesan pile onto rich tomato passata. "
-    "That's 150g of protein in a whole kilo of real pizza \u2014 every slice "
-    "pulls, every bite tastes like Friday night, not a diet. "
-    "Shop-bought ingredients, one tray, 25 minutes at 220\u00b0C. "
-    "Bake it tonight and tell me a salad ever made you this happy."
+    "My gym bag smells like pizza now, and I have never been happier. "
+    "One kilo, 150 grams of protein: 200 g Greek yogurt and 200 g flour "
+    "make the crust in one bowl \u2014 no yeast, no waiting. "
+    "Then 400 g grilled chicken, 150 g mozzarella, 30 g Parmesan, "
+    "and thick tomato passata. Twenty minutes at 220\u00b0C, blistered "
+    "and dripping. Weigh it: 1,002 g on my kitchen scale, and I ate half "
+    "of it standing up. Eat half tonight, box the rest for tomorrow's "
+    "lunch, and stop choosing between food you actually want and the "
+    "protein target you keep missing."
 )
 
 
